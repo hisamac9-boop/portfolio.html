@@ -1,0 +1,35 @@
+.logo{
+    width: 200px;
+}
+.about-img{
+    width: 500px;
+    border-radius: 20px;
+}
+.about-main{
+    display: flex;
+    gap: 20px;
+}
+#about{
+    padding: 20px;
+}
+.service-head{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.footer-menu ul{
+    list-style: none;
+}
+.footer-contact ul{
+    list-style: none;
+}
+.sk{
+    display: flex;
+    justify-content: space-between;
+}
